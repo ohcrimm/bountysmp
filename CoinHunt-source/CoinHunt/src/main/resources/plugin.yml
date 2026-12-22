@@ -1,0 +1,14 @@
+name: CoinHunt
+version: '1.0'
+main: me.coinhunt.CoinHunt
+api-version: '1.21'
+commands:
+  balance: { usage: "/balance" }
+  withdraw: { usage: "/withdraw <1-500>" }
+  contract: { usage: "/contract <beginner|intermediate|elite> <player>" }
+  setcontract: { usage: "/setcontract <tier> <reward|cost|minutes> <number>", permission: coinhunt.admin }
+  trackervillager: { usage: "/trackervillager (/trackervillager remove)", permission: coinhunt.admin }
+  shop: { usage: "/shop add <price> | /shop remove <slot>", permission: coinhunt.admin }
+  unglow: { usage: "/unglow <player>", permission: coinhunt.admin }
+permissions:
+  coinhunt.admin: { default: op }

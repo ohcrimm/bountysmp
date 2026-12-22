@@ -1,0 +1,9 @@
+start-balance: 100
+kill-reward: 10
+death-loss: 10
+glow-at: -50
+tracker-price: 50
+contracts:
+  beginner:     { reward: 25,  cost: 20,  minutes: 30 }
+  intermediate: { reward: 50,  cost: 40,  minutes: 30 }
+  elite:        { reward: 100, cost: 80,  minutes: 30 }
